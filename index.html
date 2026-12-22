@@ -105,7 +105,17 @@ body { min-height: 100vh; padding: 18px 16px 48px; }
 .brand-sub { font-size: 12px; color: var(--quiet); line-height: 1.2; }
 .btn-ghost { appearance: none; border: 0; background: var(--fill); color: var(--quiet); font: inherit; font-size: 13px; font-weight: 600; padding: 0 12px; min-height: 38px; border-radius: 999px; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; transition: transform 120ms ease-out; white-space: nowrap; }
 .btn-ghost:active { transform: scale(0.96); }
+.topbar-actions { display: flex; align-items: center; gap: 6px; flex: none; }
+.toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 12px); background: var(--key); color: var(--on-key); font-size: 13px; font-weight: 600; padding: 10px 16px; border-radius: 999px; opacity: 0; pointer-events: none; transition: opacity 160ms ease-out, transform 160ms ease-out; z-index: 50; white-space: nowrap; max-width: calc(100vw - 32px); overflow: hidden; text-overflow: ellipsis; }
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
 .glyph { width: 17px; height: 17px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.guide-list { display: flex; flex-direction: column; gap: 8px; }
+.guide-link { display: flex; align-items: center; justify-content: space-between; gap: 12px; background: var(--fill); border-radius: 14px; padding: 13px 14px; text-decoration: none; color: var(--text); transition: transform 120ms ease-out; }
+.guide-link:active { transform: scale(0.985); }
+.guide-text { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.guide-t { font-size: 14px; font-weight: 700; line-height: 1.4; letter-spacing: -0.01em; }
+.guide-s { font-size: 12.5px; color: var(--quiet); line-height: 1.45; }
+.guide-arrow { color: var(--quiet); flex: none; }
 
 .hero {
   background: radial-gradient(circle at 18% 20%, rgba(16, 185, 129, 0.42), transparent 52%),
@@ -238,10 +248,16 @@ body { min-height: 100vh; padding: 18px 16px 48px; }
         <div class="brand-sub">2027 연말정산 · 2026년 귀속분 기준</div>
       </div>
     </div>
-    <button type="button" class="btn-ghost" id="btnResetAsk" aria-label="기본 예시로 초기화">
-      <svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
-      <span>예시 값</span>
-    </button>
+    <div class="topbar-actions">
+      <button type="button" class="btn-ghost" id="btnShare" aria-label="연말콕 링크 공유">
+        <svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="m7 8 5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>
+        <span>공유</span>
+      </button>
+      <button type="button" class="btn-ghost" id="btnResetAsk" aria-label="기본 예시로 초기화">
+        <svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+        <span>예시 값</span>
+      </button>
+    </div>
   </header>
 
   <div class="inline-confirm" id="resetBar">
@@ -366,6 +382,44 @@ body { min-height: 100vh; padding: 18px 16px 48px; }
           <span class="box"><svg class="glyph" style="width:14px;height:14px" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg></span>
           <span class="check-text">12월 31일 전 연금저축(600만)·IRP 합산(900만) 잔여 한도 확인하기</span>
         </button>
+      </div>
+    </div>
+
+    <div class="card" id="guideCard">
+      <div class="card-head">
+        <h2 class="card-title">자주 찾는 2026 귀속 연말정산 가이드</h2>
+        <span class="tag green">2026년 귀속</span>
+      </div>
+      <p class="card-desc">이번 1~2월 정산에서 가장 많이 헷갈리는 네 가지를 법령 근거와 계산 예시로 정리했어요.</p>
+      <div class="guide-list">
+        <a class="guide-link" href="./guide-2017-child-tax.html">
+          <span class="guide-text">
+            <span class="guide-t">2017년생 자녀세액공제 제외 이유와 받을 수 있는 공제 총정리</span>
+            <span class="guide-s">만 9세 이상 대상에서 2017년생이 빠지는 이유와 대신 챙길 기본공제·카드 한도 상향</span>
+          </span>
+          <svg class="glyph guide-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+        </a>
+        <a class="guide-link" href="./guide-weekend-couple-rent.html">
+          <span class="guide-text">
+            <span class="guide-t">주말부부 월세 세액공제 각자 받는 법</span>
+            <span class="guide-s">다른 시·군·구 거주 무주택 맞벌이 부부 각자 공제 요건과 합산 1,000만 원 한도 계산</span>
+          </span>
+          <svg class="glyph guide-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+        </a>
+        <a class="guide-link" href="./guide-card-limit-2026.html">
+          <span class="guide-text">
+            <span class="guide-t">2026년 귀속 신용카드·체크카드 공제한도 최대 400만 원 &amp; 황금비율 가이드</span>
+            <span class="guide-s">자녀 수별 기본한도 표, 25% 문턱과 공제율 15%·30%·40% 황금비율 배분</span>
+          </span>
+          <svg class="glyph guide-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+        </a>
+        <a class="guide-link" href="./guide-elem-academy-tax.html">
+          <span class="guide-text">
+            <span class="guide-t">초2 이하 예능·체육 학원비 연말정산 공제 총정리</span>
+            <span class="guide-s">9세 미만·초2 이하 피아노·미술·태권도 학원비 15% 공제와 주 1회 월단위 요건</span>
+          </span>
+          <svg class="glyph guide-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+        </a>
       </div>
     </div>
 
@@ -535,8 +589,57 @@ body { min-height: 100vh; padding: 18px 16px 48px; }
     </div>
   </footer>
 </main>
+<div class="toast" id="shareToast" role="status" aria-live="polite"></div>
 
 <script>
+(function() {
+  const SHARE_URL = 'https://akinwg-blip.github.io/yeonmalkok/';
+  const btnShare = document.getElementById('btnShare');
+  const shareToast = document.getElementById('shareToast');
+  let toastTimer = null;
+  function showToast(msg) {
+    shareToast.textContent = msg;
+    shareToast.classList.add('show');
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => shareToast.classList.remove('show'), 2200);
+  }
+  function legacyCopy() {
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = SHARE_URL;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.top = '-1000px';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      ta.setSelectionRange(0, SHARE_URL.length);
+      const ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      return ok;
+    } catch (_) { return false; }
+  }
+  async function copyShareLink() {
+    if (navigator.clipboard && window.isSecureContext) {
+      try { await navigator.clipboard.writeText(SHARE_URL); return true; } catch (_) {}
+    }
+    return legacyCopy();
+  }
+  btnShare.addEventListener('click', async () => {
+    const isMobile = (window.matchMedia && window.matchMedia('(pointer: coarse)').matches) || /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+    if (isMobile && typeof navigator.share === 'function') {
+      try {
+        await navigator.share({ title: '연말콕 · 2027 연말정산 계산기', text: '2026년 귀속 연말정산 예상 절세액을 무료로 계산해 보세요.', url: SHARE_URL });
+        return;
+      } catch (err) {
+        if (err && err.name === 'AbortError') return;
+      }
+    }
+    const ok = await copyShareLink();
+    showToast(ok ? '링크 복사됨' : '주소를 복사해 주세요: ' + SHARE_URL);
+  });
+})();
+
 (function() {
   const DEFAULTS = {
     salary: 5800, childCount: 1, spendCredit: 1800, spendDebit: 900,

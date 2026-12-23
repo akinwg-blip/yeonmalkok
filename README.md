@@ -21,7 +21,7 @@
 - **1월 정산 전 체크리스트 & FAQ**
 - **개인정보 보호**: 회원가입 없음. 입력값은 서버로 전송·저장하지 않으며 브라우저 `localStorage`에만 저장됩니다.
 
-## 2026년 귀속 연말정산 가이드 4편
+## 2026년 귀속 연말정산 가이드 7편
 
 | 가이드 | 내용 |
 | --- | --- |
@@ -29,6 +29,9 @@
 | [주말부부 월세 세액공제 각자 받는 법 (합산 1,000만 한도)](https://akinwg-blip.github.io/yeonmalkok/guide-weekend-couple-rent.html) | 다른 시·군·구 무주택 맞벌이 부부의 각자 공제 6가지 요건, 합산 1,000만 원 한도 계산식, 17%·15% 공제율 |
 | [2026년 귀속 신용카드·체크카드 공제한도 최대 400만 원 &amp; 황금비율 가이드](https://akinwg-blip.github.io/yeonmalkok/guide-card-limit-2026.html) | 자녀 수별 기본한도표, 총급여 25% 문턱, 결제수단별 공제율과 연말 결제 황금비율 |
 | [초2 이하 예능·체육 학원비 연말정산 공제 총정리](https://akinwg-blip.github.io/yeonmalkok/guide-elem-academy-tax.html) | 9세 미만·초2 이하 자녀의 예능학원·체육시설 학원비 15% 세액공제, 주 1회 월단위 요건, 자녀 1명당 300만 원 한도 |
+| [2027년 연말정산 일정·환급금 총정리 (2026년 귀속)](https://akinwg-blip.github.io/yeonmalkok/guide-schedule-refund-2027.html) | 간소화 서비스 1.15 개통(46종), 일괄제공 1.14 명단·1.19 동의·1.20~22 제공, 회사 제출 서류와 2월 급여 정산, 4.9 환급 법정 기한 |
+| [2027년 귀속 연말정산 달라지는 제도 총정리 (2028년 초 정산부터)](https://akinwg-blip.github.io/yeonmalkok/guide-2027-rule-changes.html) | 2026.12.22 공포 개정으로 월세 1,400만 원·부양가족 300만 원·대중교통 40% 폐지·출산입양 세액공제 폐지 등 — 이번 1~2월 정산에는 미적용 |
+| [2026년 귀속 연말정산 놓치기 쉬운 공제 8가지](https://akinwg-blip.github.io/yeonmalkok/guide-missed-deductions-2026.html) | 의료비(안경·산후조리원·난임), 연금저축·IRP 900만 원, 기부금·고향사랑, 혼인세액공제, 보육수당, 국민성장펀드, 표준세액공제 13만 원 |
 
 ## 사이트 구성
 
